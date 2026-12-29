@@ -1,6 +1,6 @@
 [package]
 name = "atlas-112-oikoaudio"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Rust monorepo with Weft (MIDI-playable drawable spectral filter), Wow (wow/flutter) & Inton (microtuning)"

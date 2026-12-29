@@ -2,13 +2,13 @@
 
 **Painted filter** · Draw a spectral filter and add wow.
 
-![Atlas 112 Painted filter CLAP editor with Root, Width, Wow and Depth controls](docs/screenshot.png)
+![Atlas 112 Painted filter Cyanotype CLAP editor with Root, Width, Wow and Depth controls](docs/screenshot.png)
 
 [More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
-Built from [oikoaudio/oikoaudio](https://github.com/oikoaudio/oikoaudio) (Apache-2.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+Built from [oikoaudio/oikoaudio](https://github.com/oikoaudio/oikoaudio) (Apache-2.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Cyanotype UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
 
 Upstream project description — Rust monorepo with Weft (MIDI-playable drawable spectral filter), Wow (wow/flutter) & Inton (microtuning)
 
@@ -19,16 +19,20 @@ Prebuilt CLAP binaries are published on the [Releases](https://github.com/offlin
 - **Linux (`x86_64`)**: `atlas-112-oikoaudio-linux-x86_64.clap.tar.gz` — extract `atlas-112-oikoaudio.clap` to `~/.clap/`
 - **macOS (`arm64`)**: `atlas-112-oikoaudio-macos-arm64.clap.tar.gz` — extract `atlas-112-oikoaudio.clap` bundle to `~/Library/Audio/Plug-Ins/CLAP/`
 
+## Editor
+
+The **Cyanotype** panel uses GEDK’s native controls. Drag vertically to adjust a macro, hold Shift for finer changes, scroll to step, or right-click to restore its default.
+
 ## Build from Source
 
-Requires Rust (edition 2024) and [GEDK](https://github.com/offlineartisan/gedk):
+Use Rust 1.95+ and the [Atlas build kit](https://github.com/offlineartisan/gedk-atlas/tree/6544bfecb5038a3be0ee7e4e5ea670ba800785c5/build-kit) for the matching GEDK controls, DSP and fonts. From this checkout, run
 
 ```bash
-ATLAS_DEVICE_ID=112 cargo build --release --no-default-features --features clap
+git clone --depth 1 https://github.com/offlineartisan/gedk-atlas.git ../gedk-atlas
+bash ../gedk-atlas/build-kit/build.sh .
 ```
 
-On Linux, copy `target/release/libatlas_112_oikoaudio.so` to `atlas-112-oikoaudio.clap`.
-On macOS, package `target/release/libatlas_112_oikoaudio.dylib` into `atlas-112-oikoaudio.clap/Contents/MacOS/atlas-112-oikoaudio`.
+The native CLAP file or Apple Silicon bundle is written to `dist/`. Mac builds are ad hoc signed.
 
 ## Built With
 
