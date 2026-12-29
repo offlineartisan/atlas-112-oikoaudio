@@ -1,10 +1,16 @@
 # atlas-112-oikoaudio
 
-Rust monorepo with Weft (MIDI-playable drawable spectral filter), Wow (wow/flutter) & Inton (microtuning)
+**Painted filter** · Draw a spectral filter and add wow.
+
+![Atlas 112 Painted filter CLAP editor with Root, Width, Wow and Depth controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [oikoaudio/oikoaudio](https://github.com/oikoaudio/oikoaudio) (Apache-2.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Rust monorepo with Weft (MIDI-playable drawable spectral filter), Wow (wow/flutter) & Inton (microtuning)
 
 ## Download (Linux & macOS CLAP)
 
